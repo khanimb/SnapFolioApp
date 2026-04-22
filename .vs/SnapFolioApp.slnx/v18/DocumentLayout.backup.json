@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\data\\snapfoliodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\data\\snapfoliodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\snapfolioapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\snapfolioapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\models\\about.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\models\\about.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|c:\\users\\xanim\\desktop\\snapfolioapp\\snapfolioapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235EA4DE-EE31-4466-963C-01928FEDAE73}|SnapFolioApp\\SnapFolioApp.csproj|solutionrelative:snapfolioapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 116,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SnapFolioDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Data\\SnapFolioDbContext.cs",
+              "RelativeDocumentMoniker": "SnapFolioApp\\Data\\SnapFolioDbContext.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Data\\SnapFolioDbContext.cs",
+              "RelativeToolTip": "SnapFolioApp\\Data\\SnapFolioDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:56:32.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SnapFolioApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\appsettings.Development.json",
+              "RelativeToolTip": "SnapFolioApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T10:51:05.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\appsettings.json",
+              "RelativeDocumentMoniker": "SnapFolioApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\appsettings.json",
+              "RelativeToolTip": "SnapFolioApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T10:50:16.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Program.cs",
+              "RelativeDocumentMoniker": "SnapFolioApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Program.cs",
+              "RelativeToolTip": "SnapFolioApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:49:56.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SnapFolioApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SnapFolioApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:56:05.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SnapFolioApp",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\SnapFolioApp.csproj",
+              "RelativeDocumentMoniker": "SnapFolioApp\\SnapFolioApp.csproj",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\SnapFolioApp.csproj",
+              "RelativeToolTip": "SnapFolioApp\\SnapFolioApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-22T10:50:49.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeVm.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\ViewModels\\HomeVm.cs",
+              "RelativeDocumentMoniker": "SnapFolioApp\\ViewModels\\HomeVm.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\ViewModels\\HomeVm.cs",
+              "RelativeToolTip": "SnapFolioApp\\ViewModels\\HomeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:49:47.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "About.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Models\\About.cs",
+              "RelativeDocumentMoniker": "SnapFolioApp\\Models\\About.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Models\\About.cs",
+              "RelativeToolTip": "SnapFolioApp\\Models\\About.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:49:14.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "SnapFolioApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\SnapFolioApp\\SnapFolioApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "SnapFolioApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:49:12.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 116,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
